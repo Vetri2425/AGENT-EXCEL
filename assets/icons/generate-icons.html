@@ -1,0 +1,27 @@
+<!-- Generates placeholder icons for the Office Add-in manifest -->
+<!-- Open this file in a browser, right-click each canvas, "Save Image As" -->
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Right-click each icon and "Save Image As" to assets/icons/</h3>
+  <canvas id="icon16" width="16" height="16"></canvas>
+  <canvas id="icon32" width="32" height="32"></canvas>
+  <canvas id="icon80" width="80" height="80"></canvas>
+  <script>
+    function drawIcon(canvasId, size) {
+      const canvas = document.getElementById(canvasId);
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#0078d4';
+      ctx.fillRect(0, 0, size, size);
+      ctx.fillStyle = 'white';
+      ctx.font = `bold ${Math.round(size * 0.35)}px Arial`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('A25', size / 2, size / 2);
+    }
+    drawIcon('icon16', 16);
+    drawIcon('icon32', 32);
+    drawIcon('icon80', 80);
+  </script>
+</body>
+</html>

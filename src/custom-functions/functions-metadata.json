@@ -1,0 +1,89 @@
+{
+  "functions": [
+    {
+      "name": "AGENT25.ASK",
+      "description": "Ask the AI a question and return the answer",
+      "resultType": "string",
+      "parameters": [
+        { "name": "prompt", "description": "The question or instruction for the AI", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.ASK_WITH_DATA",
+      "description": "Ask the AI about specific data from a range",
+      "resultType": "string",
+      "parameters": [
+        { "name": "prompt", "description": "The question about the data", "type": "string" },
+        { "name": "dataRange", "description": "The cell range containing the data", "type": "string", "dimensionality": "matrix" }
+      ]
+    },
+    {
+      "name": "AGENT25.EXTRACT",
+      "description": "Extract specific information from text (emails, phones, names, dates)",
+      "resultType": "string",
+      "parameters": [
+        { "name": "text", "description": "The text to extract from", "type": "string" },
+        { "name": "what", "description": "What to extract (e.g., 'email addresses', 'phone numbers')", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.CLASSIFY",
+      "description": "Classify text into categories",
+      "resultType": "string",
+      "parameters": [
+        { "name": "text", "description": "The text to classify", "type": "string" },
+        { "name": "categories", "description": "Comma-separated list of categories", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.SUMMARIZE",
+      "description": "Summarize a range of text values",
+      "resultType": "string",
+      "parameters": [
+        { "name": "dataRange", "description": "The cell range containing text to summarize", "type": "string", "dimensionality": "matrix" }
+      ]
+    },
+    {
+      "name": "AGENT25.TRANSLATE",
+      "description": "Translate text to another language",
+      "resultType": "string",
+      "parameters": [
+        { "name": "text", "description": "The text to translate", "type": "string" },
+        { "name": "language", "description": "Target language (e.g., 'Spanish', 'French', 'Japanese')", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.FORMULA",
+      "description": "Generate an Excel formula from a natural language description",
+      "resultType": "string",
+      "parameters": [
+        { "name": "description", "description": "Describe what the formula should do", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.FIX_FORMULA",
+      "description": "Debug and fix a broken Excel formula",
+      "resultType": "string",
+      "parameters": [
+        { "name": "formula", "description": "The broken formula to fix", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.FORMAT",
+      "description": "Convert text to a specific format",
+      "resultType": "string",
+      "parameters": [
+        { "name": "text", "description": "The text to format", "type": "string" },
+        { "name": "format", "description": "Target format (e.g., 'uppercase', 'title case', 'camelCase')", "type": "string" }
+      ]
+    },
+    {
+      "name": "AGENT25.SENTIMENT",
+      "description": "Analyze the sentiment of text",
+      "resultType": "string",
+      "parameters": [
+        { "name": "text", "description": "The text to analyze", "type": "string" }
+      ]
+    }
+  ]
+}
